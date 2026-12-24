@@ -1,0 +1,121 @@
+.item {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 16px;
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 16px;
+  transition: all 0.25s ease;
+}
+
+.item:hover {
+  border-color: #c7d2fe;
+  box-shadow: 0 5px 16px rgba(99, 102, 241, 0.1);
+  transform: translateY(-2px);
+}
+
+.avatar {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #6366f1, #8b5cf6);
+  color: white;
+  font-size: 20px;
+  font-weight: 700;
+}
+
+.item:nth-child(5n + 2) .avatar {
+  background: linear-gradient(135deg, #059669, #0d9488);
+}
+
+.item:nth-child(5n + 3) .avatar {
+  background: linear-gradient(135deg, #ea580c, #f59e0b);
+}
+
+.item:nth-child(5n + 4) .avatar {
+  background: linear-gradient(135deg, #db2777, #e11d48);
+}
+
+.item:nth-child(5n + 5) .avatar {
+  background: linear-gradient(135deg, #0284c7, #2563eb);
+}
+
+.info {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  flex: 1;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.name {
+  font-size: 16px;
+  font-weight: 700;
+  color: #1e293b;
+}
+
+.number {
+  font-size: 14px;
+  color: #64748b;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.number:hover {
+  color: #4f46e5;
+  text-decoration: underline;
+}
+
+.button {
+  flex-shrink: 0;
+  padding: 10px 16px;
+  border: none;
+  border-radius: 10px;
+  background: #fef2f2;
+  color: #dc2626;
+  font-size: 14px;
+  font-weight: 600;
+  transition: all 0.25s ease;
+}
+
+.button:hover {
+  background: #dc2626;
+  color: white;
+  box-shadow: 0 4px 12px rgba(220, 38, 38, 0.2);
+}
+
+.button:active {
+  transform: scale(0.95);
+}
+
+@media (max-width: 480px) {
+  .item {
+    padding: 12px;
+    gap: 10px;
+  }
+
+  .avatar {
+    width: 40px;
+    height: 40px;
+    font-size: 17px;
+  }
+
+  .button {
+    padding: 9px 12px;
+    font-size: 13px;
+  }
+
+  .name {
+    font-size: 15px;
+  }
+
+  .number {
+    font-size: 13px;
+  }
+}
